@@ -21,6 +21,7 @@ FIELDS=(
   insdcRawReadsAccession
   gisaidIsolateId
   assemblyReferenceGenomeAccession
+  rawReads
 )
 
 # How many of the most common values to list per field
