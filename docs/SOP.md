@@ -71,7 +71,7 @@ Once ENA have confirmed the suppression, request the same suppression at NCBI se
 
 ### 4. Handling Sequences With HAS_ERRORS or stuck in WAITING state
 
-If assemblies are in state WAITING for over 5 days we need to file a ticket with ENA.
+If assemblies are in state WAITING for over 7 days we need to file a ticket with ENA.
 
 - Get the ENA-given submission ERZ-ACCESSIONs and the actual error message (in case of state HAS_ERRORS) from the db. You will need log into the db for this, I typically do this with port-forwarding: [Slack](https://loculus.slack.com/archives/C07HW5NAL03/p1724960217646709)
 
