@@ -53,3 +53,6 @@ and it will output a report:
 ...
 ```
 
+#### Non-ASCII characters
+
+Non-ASCII characters are escaped in the JSON file, but the script shows them decoded. For example, `Biom\u00e9dicale` in the JSON appears as `Biomédicale` in the report. This is standard JSON escaping: both are the same string once parsed, so nothing needs to be fixed in the file.
